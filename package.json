@@ -1,0 +1,49 @@
+{
+	"name": "pi-audio",
+	"version": "0.1.0",
+	"description": "Let Pi listen to audio files: a listen tool for any audio-capable model (OpenAI, Gemini, or a ChatGPT plan through Codex)",
+	"type": "module",
+	"license": "MIT",
+	"author": {
+		"name": "imantsk",
+		"url": "https://github.com/imantsk"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/backfire-audio/pi-audio.git"
+	},
+	"bugs": "https://github.com/backfire-audio/pi-audio/issues",
+	"homepage": "https://github.com/backfire-audio/pi-audio#readme",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"audio",
+		"listening",
+		"music",
+		"openai",
+		"gemini"
+	],
+	"files": [
+		"index.ts",
+		"src",
+		"README.md",
+		"CHANGELOG.md",
+		"LICENSE"
+	],
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	},
+	"scripts": {
+		"test": "node --test test/*.test.ts"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*",
+		"typebox": "*"
+	},
+	"engines": {
+		"node": ">=22.19.0"
+	}
+}
