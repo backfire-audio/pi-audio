@@ -1,6 +1,6 @@
 {
 	"name": "pi-audio",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Let Pi listen to audio files: a listen tool for any audio-capable model (OpenAI, Gemini, or a ChatGPT plan through Codex)",
 	"type": "module",
 	"license": "MIT",

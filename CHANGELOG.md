@@ -1,5 +1,11 @@
 # pi-audio
 
+## 1.0.0
+
+- First stable release. The `listen` tool, its parameters and the `PI_AUDIO_*` settings are unchanged from 0.1.0 and now follow semantic versioning.
+- Releases are published from GitHub Actions with npm trusted publishing.
+- The README installs from npm.
+
 ## 0.1.0
 
 - Adds the `listen` tool: pass 1-4 audio files and a question, get timestamped listening notes from an audio-capable model.
