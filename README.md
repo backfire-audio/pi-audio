@@ -24,7 +24,7 @@ Good for music and sound work: groove and feel, mix balance, artefacts, comparin
 ## Install
 
 ```sh
-pi install git:github.com/backfire-audio/pi-audio
+pi install npm:pi-audio
 ```
 
 Then set up one backend. `ffmpeg` must be on your `PATH` for the Codex backend and for formats other than WAV, MP3, M4A, WebM and Ogg.
